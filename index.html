@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Mia APES Hub">
-<title>Mia's APES Unit 3 Master Portal (V1 + V2 + V3)</title>
+<title>APES Master Portal (Unit 4 + Unit 3)</title>
 <style>
   * { box-sizing: border-box; }
   body, html { margin: 0; padding: 0; height: 100%; background: #070b14; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; color: #f8fafc; overflow: hidden; display: flex; flex-direction: column; }
@@ -28,22 +28,23 @@
 </head>
 <body>
   <div class="topbar">
-    <div class="brand">🌿 Mia's APES Master Portal (Unit 3)</div>
+    <div class="brand">🌿 APES Master Portal</div>
     <div class="v-pills">
-      <button class="vbtn active" onclick="loadVer(4, this)">⭐ V4: Fixed Videos + Smart Brain Dump + Graphs + Teach Mom</button>
+      <button class="vbtn active" onclick="loadVer(5, this)">&#128293; V5: Unit 4 Finals Cram (30-Q test + flashcards + plan)</button>
+      <button class="vbtn" onclick="loadVer(4, this)">⭐ V4: Fixed Videos + Smart Brain Dump + Graphs + Teach Mom</button>
       <button class="vbtn" onclick="loadVer(2, this)">💡 V2: "LAX" Wordplay Blur Deck + 20-Q Quiz</button>
       <button class="vbtn" onclick="loadVer(1, this)">📊 V1: 6 Visual Infographics + Packet Key</button>
     </div>
   </div>
   <iframe id="viewer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
   <script>
-    const files = { 4: "v4.html", 2: "v2.html", 1: "v1.html" };
+    const files = { 5: "v5.html", 4: "v4.html", 2: "v2.html", 1: "v1.html" };
     function loadVer(n, btn) {
       document.querySelectorAll(".vbtn").forEach(b => b.classList.remove("active"));
       if (btn) btn.classList.add("active");
-      document.getElementById("viewer").src = files[n] + "?v=20261119";
+      document.getElementById("viewer").src = files[n] + "?v=20261215";
     }
-    loadVer(4, document.querySelector(".vbtn.active"));
+    loadVer(5, document.querySelector(".vbtn.active"));
   </script>
 </body>
 </html>

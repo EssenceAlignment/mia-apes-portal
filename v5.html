@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APES Unit 4 Cram - Earth Systems and Resources</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1120;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;font-size:18px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 80px}
+h1{font-size:26px;margin:6px 0 4px;color:#5eead4}
+h2{font-size:21px;margin:28px 0 10px;color:#7dd3fc}
+.sub{color:#cbd5e1;font-size:15px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tab{background:#1e293b;border:1px solid #475569;color:#e2e8f0;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer}
+.tab.on{background:linear-gradient(135deg,#10b981,#0284c7);border-color:#38bdf8;color:#fff}
+.card{background:#111a2e;border:1px solid #243049;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 8px;font-size:19px;color:#fde68a}
+.card ul{margin:6px 0 0 20px;padding:0}
+.card li{margin:4px 0}
+.hook{background:#0f2a24;border-left:4px solid #10b981;padding:8px 12px;border-radius:8px;margin-top:10px;font-size:16px}
+.calm{background:#1a1633;border:1px solid #4c1d95;border-radius:14px;padding:16px;margin:12px 0}
+.q{font-weight:700;margin-bottom:10px}
+.opt{display:block;width:100%;text-align:left;background:#1e293b;border:1px solid #475569;color:#f1f5f9;padding:12px;border-radius:10px;margin:6px 0;font-size:16px;cursor:pointer}
+.opt.right{background:#064e3b;border-color:#10b981}
+.opt.wrong{background:#4c0519;border-color:#f43f5e}
+.why{margin-top:8px;font-size:16px;color:#cbd5e1;display:none}
+.bar{position:sticky;top:0;background:#0b1120ee;padding:8px 0;font-weight:700;color:#5eead4;z-index:2}
+.btn{background:#0284c7;border:none;color:#fff;padding:12px 16px;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;margin:6px 6px 0 0}
+.flip{cursor:pointer;min-height:110px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:20px}
+.hide{display:none}
+.note{color:#cbd5e1;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>APES Unit 4 Cram</h1>
+<div class="sub">Earth Systems and Resources. Built 12/15 for finals week. Your book's Module 28 is in here: tell Eric which topic it is (soil? atmosphere? wind?) and it gets extra questions.</div>
+
+<div class="calm">
+<b>First, 2 minutes.</b> Breathe in 4, hold 4, out 6. Five times. A calm brain remembers more in 1 hour than a panicked brain does in 3. You already know how to study (you crushed math and Spanish prep). This page just makes it short.
+</div>
+
+<div class="tabs">
+<button class="tab on" data-p="learn">1. Learn (9 cards)</button>
+<button class="tab" data-p="flash">2. Flashcards</button>
+<button class="tab" data-p="quiz">3. Practice test (30)</button>
+<button class="tab" data-p="plan">Tonight's plan</button>
+</div>
+
+<div id="learn"></div>
+<div id="flash" class="hide">
+<div class="card flip" id="fc">Tap to start</div>
+<button class="btn" id="fcPrev">Back</button><button class="btn" id="fcNext">Next</button>
+<div class="note">Say the answer out loud before you flip. Saying it counts more than reading it.</div>
+</div>
+<div id="quiz" class="hide">
+<div class="bar" id="score">Score: 0 / 0</div>
+<div id="qs"></div>
+<button class="btn" id="redo">Redo only the ones I missed</button>
+<button class="btn" id="reset">Start over</button>
+</div>
+<div id="plan" class="hide">
+<div class="card"><h2>Tonight (about 2 hours, then sleep)</h2>
+<ul>
+<li><b>Law test is tomorrow, so law goes first.</b> Use your law study guide or old quizzes. Make 1 sheet: every unit, 3 to 5 key words each. Quiz yourself on the words, not the pages.</li>
+<li>45 minutes on, 10 minutes off. Stand up on the break. Phone stays away.</li>
+<li>Last 30 minutes: APES Learn tab, cards 1 to 9, one read each. Just get familiar. Real APES practice is tomorrow night.</li>
+<li>Bed on time. Sleep is when your brain saves what you studied.</li>
+</ul></div>
+<div class="card"><h2>Tomorrow after school (APES day)</h2>
+<ul>
+<li>Practice test, all 30. Do not look anything up first.</li>
+<li>Read every explanation you missed, then hit "Redo only the ones I missed" until it is zero.</li>
+<li>Flashcards twice, out loud.</li>
+<li>Teach it to your mom in 3 minutes: plates, soil, air layers, wind cells, El Nino. If you can teach it, you know it.</li>
+</ul></div>
+<div class="card"><h2>Gym (Friday)</h2>
+<ul><li>Send your gym teacher a short note: you will be away for a family trip from (date) to (date), and ask what you need to make up and by when. Done in 2 minutes.</li></ul></div>
+<div class="card"><h2>Multiple-choice tricks (law and APES)</h2>
+<ul>
+<li>Cover the answers, answer in your head, then find the match.</li>
+<li>Cross out the 2 clearly wrong ones first.</li>
+<li>Words like "always" and "never" are usually wrong.</li>
+<li>Do not change an answer unless you find a real reason.</li>
+<li>Stuck? Mark it, move on, come back. Never leave a blank.</li>
+</ul></div>
+</div>
+</div>
+
+<script>
+var CARDS=[
+["4.1 Plate tectonics",["Earth's crust is broken into plates that move on the hot mantle (convection).","Divergent = plates pull apart: new crust, seafloor spreading, mid-ocean ridges, rift valleys.","Convergent = plates push together: subduction (ocean under continent) makes volcanoes and trenches; continent + continent makes mountains (Himalayas).","Transform = plates slide past each other: earthquakes (San Andreas, California).","Ring of Fire = the Pacific edge, full of volcanoes and quakes. Hot spots (Hawaii) are volcanoes in the middle of a plate."],"Divergent = DIVide. Convergent = COllide. Transform = slide sideways."],
+["4.2 Soil formation and erosion",["Soil forms from weathering of parent rock: physical (ice, roots), chemical (acid rain, water), biological (lichens).","Soil horizons from top down: O (organic litter), A (topsoil), E (leached zone), B (subsoil), C (weathered parent rock), R (bedrock).","Erosion = soil moved away by wind or water. Made worse by tilling, overgrazing, clear-cutting.","Fixes: no-till farming, contour plowing, terracing, windbreaks, cover crops."],"Horizons top to bottom: Oh Aren't Eric's Bananas Crazy, Right?"],
+["4.3 Soil composition and properties",["Soil texture = sand (big), silt (medium), clay (tiny). Read it with the soil texture triangle.","Loam = a good mix, best for farming.","Sand drains fast and holds little water. Clay holds water but drains slowly and packs down.","Porosity = space between particles. Permeability = how fast water moves through.","Good soil: high organic matter, good water holding, good nutrients (N, P, K)."],"Sand = sieve. Clay = sponge that gets soggy. Loam = just right."],
+["4.4 Earth's atmosphere",["Layers bottom up: troposphere, stratosphere, mesosphere, thermosphere.","Troposphere: all weather, most air, gets colder as you go up.","Stratosphere: ozone layer, absorbs UV, gets warmer as you go up.","Air is about 78% nitrogen, 21% oxygen, 1% argon, a little CO2 and water vapor."],"Order up: The Strong Man Thinks. Weather in the Tropo, ozone in the Strato."],
+["4.5 Global wind patterns",["Sun heats the equator most. Warm air rises, cools, drops rain: rainforests near the equator.","Air sinks around 30 degrees N and S: dry, so deserts sit there.","Convection loops: Hadley cells (0-30), Ferrel cells (30-60), Polar cells (60-90).","Coriolis effect: Earth's spin bends winds. Makes trade winds (blow toward the equator from the east) and westerlies."],"Rises at the equator = rain. Sinks at 30 = deserts."],
+["4.6 Watersheds",["A watershed is all the land that drains into one river, lake or bay.","Set by high ground (ridges) around it.","What happens upstream (farms, cities, logging) shows up downstream: runoff, sediment, pollution.","Healthy watersheds: plants and wetlands slow runoff and filter water."],"Everyone lives in a watershed. Whatever goes on the land ends up in the water."],
+["4.7 Solar radiation and seasons",["Insolation = incoming solar radiation. Strongest at the equator because sunlight hits straight on.","Near the poles light hits at a low angle and spreads out, so it is weaker.","Seasons come from Earth's 23.5 degree tilt, NOT from distance to the sun.","Albedo = how much light a surface reflects. Snow and ice high albedo, dark ocean and forest low."],"Tilt makes seasons. Angle makes heat."],
+["4.8 Geography and climate",["Rain shadow: wet air rises up a mountain and rains on the windward side; the leeward side is dry (a desert).","Oceans hold heat, so coasts have milder weather than inland.","Ocean currents move heat around the planet (Gulf Stream warms western Europe).","Thermohaline circulation: cold, salty water sinks near the poles and drives deep currents."],"Rain on the way up the mountain, dry on the way down."],
+["4.9 El Nino and La Nina (ENSO)",["Normal: trade winds push warm water west toward Asia; cold nutrient-rich water upwells off South America (good fishing).","El Nino: trade winds weaken, warm water moves back east. Less upwelling, fisheries crash off Peru, more rain in the southern US and South America, drought in Australia and Indonesia.","La Nina: stronger than normal trade winds, colder water off South America, the opposite effects.","Repeats every few years."],"El Nino = warm water comes east, fish leave. La Nina = extra cold, extra upwelling."]
+];
+var Q=[
+["Plates moving apart at a mid-ocean ridge is a...",["Convergent boundary","Divergent boundary","Transform boundary","Hot spot"],1,"Divergent = divide. New crust forms as the plates pull apart."],
+["An ocean plate sliding under a continental plate is called...",["Seafloor spreading","Subduction","Weathering","Upwelling"],1,"Subduction happens at convergent boundaries and builds volcanoes and trenches."],
+["The San Andreas Fault is an example of a...",["Transform boundary","Divergent boundary","Hot spot","Rift valley"],0,"Plates slide past each other, so lots of earthquakes."],
+["The Himalaya mountains formed when...",["Two ocean plates pulled apart","Two continental plates collided","A hot spot erupted","A transform fault slipped"],1,"Continent + continent at a convergent boundary pushes up mountains."],
+["Hawaii's volcanoes formed from...",["A subduction zone","A transform boundary","A hot spot under the plate","Ocean upwelling"],2,"Hot spots make volcanoes in the middle of a plate."],
+["What drives plate movement?",["The Coriolis effect","Convection currents in the mantle","Ocean tides","Wind"],1,"Hot mantle rock rises, cools and sinks in loops that drag the plates."],
+["Which soil horizon is the topsoil?",["O","A","B","C"],1,"O is leaf litter on top, A is topsoil, B is subsoil."],
+["Which soil horizon is mostly decaying leaves and organic matter?",["O","A","E","R"],0,"O = organic."],
+["Lichens breaking down rock is an example of...",["Physical weathering","Biological weathering","Erosion","Deposition"],1,"Living things breaking rock = biological weathering."],
+["Which practice REDUCES soil erosion?",["Clear-cutting","Overgrazing","Contour plowing","Tilling every season"],2,"Plowing along the hill's shape slows water running down. The others make erosion worse."],
+["Which soil type drains water fastest?",["Clay","Silt","Sand","Loam"],2,"Big particles, big gaps, water runs right through."],
+["Which soil holds the most water but drains slowly?",["Sand","Clay","Gravel","Loam"],1,"Tiny particles hold water tightly."],
+["The best soil for most farming is...",["Pure sand","Pure clay","Loam","Bedrock"],2,"Loam is a balanced mix of sand, silt and clay."],
+["Permeability means...",["How much organic matter soil has","How fast water moves through soil","The color of soil","The pH of soil"],1,"Porosity is the space; permeability is the flow."],
+["Where does almost all weather happen?",["Troposphere","Stratosphere","Mesosphere","Thermosphere"],0,"The lowest layer holds most of the air and water vapor."],
+["The ozone layer is in the...",["Troposphere","Stratosphere","Mesosphere","Thermosphere"],1,"Ozone in the stratosphere absorbs UV light."],
+["The most common gas in the atmosphere is...",["Oxygen","Carbon dioxide","Nitrogen","Argon"],2,"About 78% nitrogen, 21% oxygen."],
+["Why are many deserts found near 30 degrees latitude?",["Air rises there and makes rain","Dry air sinks there","It is closest to the sun","Ocean currents are cold there"],1,"Air that rose at the equator sinks at 30 degrees, already dried out."],
+["Why does it rain a lot near the equator?",["Warm air rises, cools and drops rain","Cold air sinks","The Coriolis effect stops there","There are no mountains"],0,"Rising warm air cools and its water condenses into rain."],
+["The Coriolis effect is caused by...",["The moon's pull","Earth's rotation","Earth's tilt","Ocean salt"],1,"Earth spinning bends the path of moving air and water."],
+["The convection loop between 0 and 30 degrees is the...",["Polar cell","Ferrel cell","Hadley cell","Gulf Stream"],2,"Hadley cells sit closest to the equator."],
+["A watershed is...",["Only the river itself","All the land that drains into one body of water","A type of wetland plant","An underground aquifer"],1,"It is the whole area of land feeding one river, lake or bay."],
+["Fertilizer from a farm upstream most likely ends up...",["Staying on the farm","Downstream in the same watershed","In the stratosphere","In a different watershed over the mountains"],1,"Runoff flows downhill through its own watershed."],
+["What causes Earth's seasons?",["Distance from the sun","Earth's 23.5 degree tilt","The moon","Ocean currents"],1,"Big trap answer: it is the tilt, not the distance."],
+["Why is sunlight weaker near the poles?",["The poles are farther from the sun","Light hits at a low angle and spreads over more area","The poles have no atmosphere","Ice absorbs it all"],1,"Low angle spreads the same energy over more ground."],
+["Fresh snow has...",["High albedo","Low albedo","No albedo","Negative albedo"],0,"Snow reflects most sunlight."],
+["The dry side of a mountain range is the...",["Windward side","Leeward side, in the rain shadow","Equator side","Coastal side"],1,"Wet air rains on the way up, so the far side is dry."],
+["Why do coastal cities have milder weather than inland cities?",["The ocean holds and releases heat slowly","Coasts are closer to the sun","Coasts have less air","Mountains block the sun"],0,"Water heats and cools slowly, so it evens out temperatures."],
+["During El Nino, fishing off the coast of Peru...",["Gets much better","Drops because upwelling weakens","Is not affected","Moves to Australia"],1,"Warm water blocks the cold nutrient-rich upwelling, so fish leave."],
+["During El Nino, the trade winds...",["Get stronger","Weaken","Reverse every day","Disappear forever"],1,"Weaker trade winds let warm water slosh back east. La Nina is the stronger-wind version."]
+];
+function show(p){["learn","flash","quiz","plan"].forEach(function(x){document.getElementById(x).classList.toggle("hide",x!==p)});document.querySelectorAll(".tab").forEach(function(t){t.classList.toggle("on",t.dataset.p===p)})}
+document.querySelectorAll(".tab").forEach(function(t){t.onclick=function(){show(t.dataset.p);window.scrollTo(0,0)}});
+var L=document.getElementById("learn");
+CARDS.forEach(function(c){var d=document.createElement("div");d.className="card";var h="<h2>"+c[0]+"</h2><ul>";c[1].forEach(function(b){h+="<li>"+b+"</li>"});h+="</ul><div class='hook'>Memory hook: "+c[2]+"</div>";d.innerHTML=h;L.appendChild(d)});
+var FC=[];Q.forEach(function(q){FC.push([q[0],q[1][q[2]]])});var fi=-1,side=0,fc=document.getElementById("fc");
+function drawFC(){if(fi<0)return;fc.textContent=side?FC[fi][1]:FC[fi][0];fc.style.color=side?"#5eead4":"#f1f5f9"}
+fc.onclick=function(){if(fi<0){fi=0;side=0}else side=1-side;drawFC()};
+document.getElementById("fcNext").onclick=function(){fi=(fi+1)%FC.length;side=0;drawFC()};
+document.getElementById("fcPrev").onclick=function(){fi=(fi-1+FC.length)%FC.length;side=0;drawFC()};
+var KEY="apes-u4-v5",st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function render(only){var box=document.getElementById("qs");box.innerHTML="";Q.forEach(function(q,i){if(only&&st[i]===q[2])return;var d=document.createElement("div");d.className="card";d.innerHTML="<div class='q'>"+(i+1)+". "+q[0]+"</div>";q[1].forEach(function(o,j){var b=document.createElement("button");b.className="opt";b.textContent=o;b.onclick=function(){st[i]=j;save();mark(d,i);score()};d.appendChild(b)});var w=document.createElement("div");w.className="why";w.textContent=q[3];d.appendChild(w);box.appendChild(d);if(!only&&st[i]!==undefined)mark(d,i)});score()}
+function mark(d,i){var bs=d.querySelectorAll(".opt");bs.forEach(function(b,j){b.classList.remove("right","wrong");if(j===Q[i][2])b.classList.add("right");else if(j===st[i])b.classList.add("wrong")});d.querySelector(".why").style.display="block"}
+function score(){var a=0,r=0;Q.forEach(function(q,i){if(st[i]!==undefined){a++;if(st[i]===q[2])r++}});document.getElementById("score").textContent="Score: "+r+" / "+a+" answered (of "+Q.length+")"+(a===Q.length&&r===Q.length?"  - all 30. You are ready.":"")}
+document.getElementById("redo").onclick=function(){Q.forEach(function(q,i){if(st[i]!==q[2])delete st[i]});save();render(true);window.scrollTo(0,0)};
+document.getElementById("reset").onclick=function(){st={};save();render(false);window.scrollTo(0,0)};
+render(false);
+</script>
+</body>
+</html>
