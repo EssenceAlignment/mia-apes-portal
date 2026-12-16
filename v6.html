@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070a24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Sky to Sea Floor: APES Unit 4</title>
 <meta name="description" content="APES Unit 4 study page: Earth systems from the sky to the sea floor, one layer per screen, with a 30-question practice test.">
 <style>/* Hallmark - theme: custom, by request (dive-file, sky to sea floor) - posture: committed - shape: app screen - job: study for a test - nav: none, a depth meter - footer: none - hero: stage */
@@ -10,7 +13,7 @@
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
 html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
-body{margin:0;font-family:var(--body);background:var(--band-floor)}
+body{margin:0;font-family:var(--body);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;background:var(--band-floor)}
 .layer{min-height:100svh;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;padding:12vh 8vw;background:var(--bg);position:relative;overflow:hidden}
 .layer::before{content:"";position:absolute;inset:-20%;background:radial-gradient(60% 40% at 50% 30%,var(--glow),transparent 70%);animation:drift 24s ease-in-out infinite alternate;pointer-events:none}
 @keyframes drift{from{transform:translateY(-3%)}to{transform:translateY(3%)}}
@@ -34,6 +37,8 @@ li{font-size:clamp(21px,2.2vw,26px);line-height:1.5;margin:16px 0}
 .btn{margin-top:20px;min-height:56px;padding:12px 28px;border-radius:24px;border:0;background:var(--gold);color:var(--ink);font:inherit;font-size:21px;font-weight:700;cursor:pointer}
 .opt:active,.btn:active{transform:scale(.98)}
 @media print{:root{--p-ink:#24304d;--p-gold:#8a5412;--ink:#24304d;--gold:#8a5412;--gold-on-light:#8a5412;--cream:#24304d;--cream-soft:#24304d;--meter-bg:var(--paper)}.cream,.ink,.ink .g,.meter,.opt,.btn{color:var(--p-ink)}.g{color:var(--p-gold)}.layer{min-height:0;padding:24px;background:var(--paper);break-inside:avoid}.layer::before,.meter,.btn{display:none}.g{color:var(--gold-on-light)}}
+@media (max-width:600px){.layer{padding:72px 20px 96px}h2{margin-bottom:20px}li{margin:12px 0}.hook{margin-top:24px}.quizs{align-items:flex-start;padding-top:48px}.q{font-size:26px}.opt{font-size:20px;padding:12px 16px;margin:8px 0}.why{font-size:20px}}
+@media (max-height:700px){.layer{padding-top:48px;padding-bottom:80px}h2{font-size:36px}}
 .count{font-size:20px;opacity:.85;margin-bottom:16px}
 </style></head><body>
 <section class="layer cream b-space" data-label="Above the sky" aria-label="Above the sky"><div class="in"><h2>Calm brain, <span class="g">more</span> done.</h2><ul><li>Breathe in 4, hold 4, out 6.</li><li>Five times. Then sink one screen at a time.</li><li>Sky to sea floor: all of Unit 4.</li></ul><p class="hook">Swipe up to start.</p></div></section>
