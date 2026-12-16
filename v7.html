@@ -34,6 +34,7 @@ h1 .seal{color:var(--seal)}
 .btn:focus-visible,.opt:focus-visible,.mode:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
 .count{font-size:20px;color:var(--ink-soft);margin:16px 0 0;text-align:center}
 .note{font-size:20px;color:var(--ink-soft);margin:24px 0 0}
+@media (max-width:600px){h1{margin:8px 0 8px}.lead{margin-bottom:12px}.modes{margin:4px 0 16px}.q{margin-bottom:12px}}
 @media print{:root{--paper:#fffdf8;--ink:#24304d;--seal:#8a5412;--ink-soft:#24304d;--on-seal:#fffdf8}.modes,.row,.btn{display:none}.tag,.term,.mean,.q,.opt,.count,.note,.lead,h1{color:var(--ink)}}
 </style></head><body>
 <main>
@@ -68,7 +69,7 @@ function test(){mT.classList.add("on");mC.classList.remove("on");stage.innerHTML
  var i=order[pos],q=Q[i],done=false;stage.appendChild(el("p","tag",q[4]));stage.appendChild(el("p","q",q[0]));var why=el("p","why","");
  q[1].forEach(function(o,j){var b=el("button","opt",o);b.onclick=function(){if(done)return;done=true;st.a[i]=j;save();
   [].forEach.call(stage.querySelectorAll(".opt"),function(x,k){if(k===q[2])x.classList.add("right");else if(k===j)x.classList.add("wrong")});
-  why.textContent=(j===q[2]?"Yes. ":"Not quite. ")+q[3];var row=el("div","row"),n=el("button","btn",pos+1<order.length?"Next":"See my score");n.onclick=function(){pos++;test()};row.appendChild(n);stage.appendChild(row);n.focus()};stage.appendChild(b)});
+  why.textContent=(j===q[2]?"Yes. ":"Not quite. ")+q[3];var row=el("div","row"),n=el("button","btn",pos+1<order.length?"Next":"See my score");n.onclick=function(){pos++;test();mT.scrollIntoView({block:"start"})};row.appendChild(n);stage.appendChild(row);n.focus()};stage.appendChild(b)});
  stage.appendChild(why);stage.appendChild(el("p","count","Question "+(pos+1)+" of "+order.length))}
 mC.onclick=function(){cards()};mT.onclick=function(){if(!order.length)start(false);else test()};
 addEventListener("keydown",function(e){if(!mC.classList.contains("on"))return;if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();stage.querySelector(".btn:not(.ghost)").click()}else if(e.key==="ArrowLeft"){stage.querySelector(".btn.ghost").click()}});
